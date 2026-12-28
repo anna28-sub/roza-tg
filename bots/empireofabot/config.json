@@ -1,4 +1,4 @@
-{
+[{
   "name": "empireofabot",
   "token_env": "BOT_TOKEN_1",
   "substitutions": {
@@ -6,3 +6,4 @@
   },
   "env_vars": ["CHANNEL_LINK_1"]
 }
+]

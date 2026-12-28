@@ -1,4 +1,4 @@
-{
+[{
   "name": "goddesskvinnbot",
   "token_env": "BOT_TOKEN_3",
   "substitutions": {
@@ -6,3 +6,4 @@
   },
   "env_vars": ["CHANNEL_LINK_3"]
 }
+]
